@@ -6,8 +6,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-55145132-244c-448c-8e6f-8780866e4862?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D10131015-55145132-244c-448c-8e6f-8780866e4862%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 166,
-    "last_checked": "2026-12-20T17:44:26.177Z"
+    "latency": 123,
+    "last_checked": "2026-12-20T20:46:51.882Z"
   },
   {
     "name": "Marketstack",
@@ -16,8 +16,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-9cbac391-3611-4f50-9bfd-d24ae41c97c1?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D10131015-9cbac391-3611-4f50-9bfd-d24ae41c97c1%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 510,
-    "last_checked": "2026-12-20T17:44:26.564Z"
+    "latency": 733,
+    "last_checked": "2026-12-20T20:46:52.537Z"
   },
   {
     "name": "Weatherstack",
@@ -26,8 +26,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-276c4312-f682-425d-b6b1-0f82c0a7f2b3?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D10131015-276c4312-f682-425d-b6b1-0f82c0a7f2b3%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 455,
-    "last_checked": "2026-12-20T17:44:26.510Z"
+    "latency": 337,
+    "last_checked": "2026-12-20T20:46:52.142Z"
   },
   {
     "name": "Numverify",
@@ -36,8 +36,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-0760d25e-b802-412e-b0e4-26e5ca3b9ffa?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D10131015-0760d25e-b802-412e-b0e4-26e5ca3b9ffa%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 553,
-    "last_checked": "2026-12-20T17:44:26.609Z"
+    "latency": 474,
+    "last_checked": "2026-12-20T20:46:52.280Z"
   },
   {
     "name": "Fixer",
@@ -46,8 +46,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-0d9c66b3-5f1a-42ed-a5ca-379217bd629d?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D10131015-0d9c66b3-5f1a-42ed-a5ca-379217bd629d%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 551,
-    "last_checked": "2026-12-20T17:44:26.608Z"
+    "latency": 535,
+    "last_checked": "2026-12-20T20:46:52.342Z"
   },
   {
     "name": "Aviationstack",
@@ -56,8 +56,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-72ee0d35-018e-4370-a2b6-a66d3ebd5b5a?action=collection/fork)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 633,
-    "last_checked": "2026-12-20T17:44:26.692Z"
+    "latency": 592,
+    "last_checked": "2026-12-20T20:46:52.400Z"
   },
   {
     "name": "Zenserp",
@@ -66,8 +66,8 @@
     "auth": "[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 128px; height: 32px;\">](https://god.gw.postman.com/run-collection/10131015-a3d63243-081e-4961-a2f0-39c7a9394b8d?action=collection/fork)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 493,
-    "last_checked": "2026-12-20T17:44:26.553Z"
+    "latency": 347,
+    "last_checked": "2026-12-20T20:46:52.156Z"
   },
   {
     "name": "Filestack",
@@ -76,8 +76,8 @@
     "auth": "[Documentation](https://www.filestack.com/docs/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 366,
-    "last_checked": "2026-12-20T17:44:26.426Z"
+    "latency": 243,
+    "last_checked": "2026-12-20T20:46:52.052Z"
   },
   {
     "name": "Screenshotlayer",
@@ -86,8 +86,8 @@
     "auth": "[Documentation](https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 581,
-    "last_checked": "2026-12-20T17:44:26.642Z"
+    "latency": 558,
+    "last_checked": "2026-12-20T20:46:52.368Z"
   },
   {
     "name": "Exchangerate Host",
@@ -96,8 +96,8 @@
     "auth": "[Documentation](https://docs.apilayer.com/Exchangerate/docs/api-documentation?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 647,
-    "last_checked": "2026-12-20T17:44:26.709Z"
+    "latency": 574,
+    "last_checked": "2026-12-20T20:46:52.385Z"
   },
   {
     "name": "Mailboxlayer",
@@ -106,8 +106,8 @@
     "auth": "[Documentation](https://docs.apilayer.com/mailboxlayer/docs/api-documentation?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 643,
-    "last_checked": "2026-12-20T17:44:26.706Z"
+    "latency": 464,
+    "last_checked": "2026-12-20T20:46:52.276Z"
   },
   {
     "name": "IPstack MCP",
@@ -116,8 +116,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 614,
-    "last_checked": "2026-12-20T17:44:26.677Z"
+    "latency": 493,
+    "last_checked": "2026-12-20T20:46:52.305Z"
   },
   {
     "name": "Filestack MCP",
@@ -126,8 +126,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 685,
-    "last_checked": "2026-12-20T17:44:26.749Z"
+    "latency": 687,
+    "last_checked": "2026-12-20T20:46:52.500Z"
   },
   {
     "name": "12happy",
@@ -136,8 +136,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 570,
-    "last_checked": "2026-12-20T17:44:26.635Z"
+    "latency": 584,
+    "last_checked": "2026-12-20T20:46:52.397Z"
   },
   {
     "name": "aamio",
@@ -146,8 +146,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 857,
-    "last_checked": "2026-12-20T17:44:26.923Z"
+    "latency": 656,
+    "last_checked": "2026-12-20T20:46:52.470Z"
   },
   {
     "name": "Agent Nexus",
@@ -156,8 +156,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 799,
-    "last_checked": "2026-12-20T17:44:26.865Z"
+    "latency": 862,
+    "last_checked": "2026-12-20T20:46:52.677Z"
   },
   {
     "name": "Atwork",
@@ -166,8 +166,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1073,
-    "last_checked": "2026-12-20T17:44:27.140Z"
+    "latency": 1140,
+    "last_checked": "2026-12-20T20:46:52.955Z"
   },
   {
     "name": "Bewary",
@@ -176,8 +176,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 846,
-    "last_checked": "2026-12-20T17:44:26.914Z"
+    "latency": 810,
+    "last_checked": "2026-12-20T20:46:52.626Z"
   },
   {
     "name": "BlockVectra",
@@ -186,8 +186,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 827,
-    "last_checked": "2026-12-20T17:44:26.895Z"
+    "latency": 839,
+    "last_checked": "2026-12-20T20:46:52.655Z"
   },
   {
     "name": "BTB Finance",
@@ -196,8 +196,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1135,
-    "last_checked": "2026-12-20T17:44:27.204Z"
+    "latency": 710,
+    "last_checked": "2026-12-20T20:46:52.527Z"
   },
   {
     "name": "Cambio Uruguay",
@@ -206,8 +206,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 408,
-    "last_checked": "2026-12-20T17:44:27.612Z"
+    "latency": 380,
+    "last_checked": "2026-12-20T20:46:53.335Z"
   },
   {
     "name": "CartViral",
@@ -216,8 +216,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 119,
-    "last_checked": "2026-12-20T17:44:27.325Z"
+    "latency": 357,
+    "last_checked": "2026-12-20T20:46:53.313Z"
   },
   {
     "name": "Catastro GPS",
@@ -226,8 +226,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 410,
-    "last_checked": "2026-12-20T17:44:27.616Z"
+    "latency": 491,
+    "last_checked": "2026-12-20T20:46:53.448Z"
   },
   {
     "name": "CityOn",
@@ -236,8 +236,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 794,
-    "last_checked": "2026-12-20T17:44:28.001Z"
+    "latency": 718,
+    "last_checked": "2026-12-20T20:46:53.676Z"
   },
   {
     "name": "Company Facts",
@@ -246,8 +246,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 168,
-    "last_checked": "2026-12-20T17:44:27.376Z"
+    "latency": 246,
+    "last_checked": "2026-12-20T20:46:53.204Z"
   },
   {
     "name": "ContextFetch",
@@ -256,8 +256,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 547,
-    "last_checked": "2026-12-20T17:44:27.755Z"
+    "latency": 534,
+    "last_checked": "2026-12-20T20:46:53.493Z"
   },
   {
     "name": "corpusAI Cloud Pricing",
@@ -266,8 +266,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 421,
-    "last_checked": "2026-12-20T17:44:27.630Z"
+    "latency": 326,
+    "last_checked": "2026-12-20T20:46:53.286Z"
   },
   {
     "name": "Council of AI",
@@ -276,8 +276,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 859,
-    "last_checked": "2026-12-20T17:44:28.068Z"
+    "latency": 762,
+    "last_checked": "2026-12-20T20:46:53.722Z"
   },
   {
     "name": "CoworkingView",
@@ -286,8 +286,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 897,
-    "last_checked": "2026-12-20T17:44:28.107Z"
+    "latency": 786,
+    "last_checked": "2026-12-20T20:46:53.747Z"
   },
   {
     "name": "crawlbrulee",
@@ -296,8 +296,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 934,
-    "last_checked": "2026-12-20T17:44:28.145Z"
+    "latency": 671,
+    "last_checked": "2026-12-20T20:46:53.632Z"
   },
   {
     "name": "CrowdWisdom Trading",
@@ -306,8 +306,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 565,
-    "last_checked": "2026-12-20T17:44:27.777Z"
+    "latency": 435,
+    "last_checked": "2026-12-20T20:46:53.397Z"
   },
   {
     "name": "Data and APIs",
@@ -316,8 +316,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 630,
-    "last_checked": "2026-12-20T17:44:27.842Z"
+    "latency": 1538,
+    "last_checked": "2026-12-20T20:46:54.500Z"
   },
   {
     "name": "Disban",
@@ -326,8 +326,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 683,
-    "last_checked": "2026-12-20T17:44:27.896Z"
+    "latency": 439,
+    "last_checked": "2026-12-20T20:46:53.402Z"
   },
   {
     "name": "Dispola",
@@ -336,8 +336,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1297,
-    "last_checked": "2026-12-20T17:44:28.510Z"
+    "latency": 1906,
+    "last_checked": "2026-12-20T20:46:54.869Z"
   },
   {
     "name": "Edgepedia",
@@ -346,8 +346,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 667,
-    "last_checked": "2026-12-20T17:44:27.880Z"
+    "latency": 644,
+    "last_checked": "2026-12-20T20:46:53.607Z"
   },
   {
     "name": "EU ETF Check",
@@ -356,8 +356,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 417,
-    "last_checked": "2026-12-20T17:44:27.631Z"
+    "latency": 465,
+    "last_checked": "2026-12-20T20:46:53.429Z"
   },
   {
     "name": "EU Nordic Open Data",
@@ -366,8 +366,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 772,
-    "last_checked": "2026-12-20T17:44:27.987Z"
+    "latency": 602,
+    "last_checked": "2026-12-20T20:46:53.567Z"
   },
   {
     "name": "European Financial Data",
@@ -376,8 +376,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 882,
-    "last_checked": "2026-12-20T17:44:28.097Z"
+    "latency": 827,
+    "last_checked": "2026-12-20T20:46:53.792Z"
   },
   {
     "name": "Filesystem",
@@ -386,8 +386,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 709,
-    "last_checked": "2026-12-20T17:44:27.925Z"
+    "latency": 712,
+    "last_checked": "2026-12-20T20:46:53.678Z"
   },
   {
     "name": "FindIP MCP",
@@ -396,8 +396,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 835,
-    "last_checked": "2026-12-20T17:44:28.052Z"
+    "latency": 670,
+    "last_checked": "2026-12-20T20:46:53.636Z"
   },
   {
     "name": "FMCSA Carrier Intelligence",
@@ -406,8 +406,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1183,
-    "last_checked": "2026-12-20T17:44:29.694Z"
+    "latency": 751,
+    "last_checked": "2026-12-20T20:46:55.620Z"
   },
   {
     "name": "Geo Govoy",
@@ -416,8 +416,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 643,
-    "last_checked": "2026-12-20T17:44:29.154Z"
+    "latency": 697,
+    "last_checked": "2026-12-20T20:46:55.567Z"
   },
   {
     "name": "Git",
@@ -426,8 +426,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 300,
-    "last_checked": "2026-12-20T17:44:28.812Z"
+    "latency": 330,
+    "last_checked": "2026-12-20T20:46:55.201Z"
   },
   {
     "name": "GitHub",
@@ -436,8 +436,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 439,
-    "last_checked": "2026-12-20T17:44:28.952Z"
+    "latency": 464,
+    "last_checked": "2026-12-20T20:46:55.336Z"
   },
   {
     "name": "Green Screen Memes",
@@ -446,8 +446,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 174,
-    "last_checked": "2026-12-20T17:44:28.688Z"
+    "latency": 146,
+    "last_checked": "2026-12-20T20:46:55.018Z"
   },
   {
     "name": "Hearthis",
@@ -456,8 +456,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 468,
-    "last_checked": "2026-12-20T17:44:28.982Z"
+    "latency": 282,
+    "last_checked": "2026-12-20T20:46:55.156Z"
   },
   {
     "name": "HEY Research Lab",
@@ -466,8 +466,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 442,
-    "last_checked": "2026-12-20T17:44:28.956Z"
+    "latency": 343,
+    "last_checked": "2026-12-20T20:46:55.216Z"
   },
   {
     "name": "iGaming Tools",
@@ -476,8 +476,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1331,
-    "last_checked": "2026-12-20T17:44:29.846Z"
+    "latency": 1080,
+    "last_checked": "2026-12-20T20:46:55.954Z"
   },
   {
     "name": "Inbox eSIM",
@@ -486,8 +486,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 393,
-    "last_checked": "2026-12-20T17:44:28.908Z"
+    "latency": 316,
+    "last_checked": "2026-12-20T20:46:55.190Z"
   },
   {
     "name": "IndiaInsurances",
@@ -496,8 +496,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 364,
-    "last_checked": "2026-12-20T17:44:28.880Z"
+    "latency": 233,
+    "last_checked": "2026-12-20T20:46:55.107Z"
   },
   {
     "name": "InferIndex MCP",
@@ -506,8 +506,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1123,
-    "last_checked": "2026-12-20T17:44:29.639Z"
+    "latency": 1281,
+    "last_checked": "2026-12-20T20:46:56.156Z"
   },
   {
     "name": "InjectScan",
@@ -516,8 +516,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 838,
-    "last_checked": "2026-12-20T17:44:29.354Z"
+    "latency": 608,
+    "last_checked": "2026-12-20T20:46:55.483Z"
   },
   {
     "name": "ipvolt Proxy Toolkit",
@@ -526,8 +526,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 809,
-    "last_checked": "2026-12-20T17:44:29.326Z"
+    "latency": 669,
+    "last_checked": "2026-12-20T20:46:55.545Z"
   },
   {
     "name": "iQuota",
@@ -536,8 +536,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 823,
-    "last_checked": "2026-12-20T17:44:29.341Z"
+    "latency": 1114,
+    "last_checked": "2026-12-20T20:46:55.991Z"
   },
   {
     "name": "Ironflow",
@@ -546,8 +546,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 830,
-    "last_checked": "2026-12-20T17:44:29.348Z"
+    "latency": 810,
+    "last_checked": "2026-12-20T20:46:55.687Z"
   },
   {
     "name": "JamFrame MCP",
@@ -556,8 +556,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 631,
-    "last_checked": "2026-12-20T17:44:29.150Z"
+    "latency": 456,
+    "last_checked": "2026-12-20T20:46:55.334Z"
   },
   {
     "name": "Kuro",
@@ -566,8 +566,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 644,
-    "last_checked": "2026-12-20T17:44:29.163Z"
+    "latency": 393,
+    "last_checked": "2026-12-20T20:46:55.271Z"
   },
   {
     "name": "KWeather",
@@ -576,8 +576,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1343,
-    "last_checked": "2026-12-20T17:44:29.863Z"
+    "latency": 1039,
+    "last_checked": "2026-12-20T20:46:55.917Z"
   },
   {
     "name": "Lead Scorer",
@@ -586,8 +586,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1123,
-    "last_checked": "2026-12-20T17:44:29.643Z"
+    "latency": 877,
+    "last_checked": "2026-12-20T20:46:55.756Z"
   },
   {
     "name": "Loupe",
@@ -596,8 +596,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Offline",
-    "latency": 945,
-    "last_checked": "2026-12-20T17:44:29.466Z"
+    "latency": 606,
+    "last_checked": "2026-12-20T20:46:55.485Z"
   },
   {
     "name": "LucyESL",
@@ -606,8 +606,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 464,
-    "last_checked": "2026-12-20T17:44:30.327Z"
+    "latency": 450,
+    "last_checked": "2026-12-20T20:46:56.606Z"
   },
   {
     "name": "Master Setter",
@@ -616,8 +616,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 172,
-    "last_checked": "2026-12-20T17:44:30.036Z"
+    "latency": 96,
+    "last_checked": "2026-12-20T20:46:56.253Z"
   },
   {
     "name": "MDR Ledger",
@@ -626,8 +626,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 309,
-    "last_checked": "2026-12-20T17:44:30.174Z"
+    "latency": 307,
+    "last_checked": "2026-12-20T20:46:56.464Z"
   },
   {
     "name": "Moedux",
@@ -636,8 +636,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 538,
-    "last_checked": "2026-12-20T17:44:30.403Z"
+    "latency": 523,
+    "last_checked": "2026-12-20T20:46:56.681Z"
   },
   {
     "name": "Monocrawl",
@@ -646,8 +646,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 480,
-    "last_checked": "2026-12-20T17:44:30.346Z"
+    "latency": 507,
+    "last_checked": "2026-12-20T20:46:56.665Z"
   },
   {
     "name": "NameOcean",
@@ -656,8 +656,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1462,
-    "last_checked": "2026-12-20T17:44:31.329Z"
+    "latency": 1100,
+    "last_checked": "2026-12-20T20:46:57.259Z"
   },
   {
     "name": "Octocrawl",
@@ -666,8 +666,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Offline",
-    "latency": 233,
-    "last_checked": "2026-12-20T17:44:30.100Z"
+    "latency": 186,
+    "last_checked": "2026-12-20T20:46:56.345Z"
   },
   {
     "name": "Oil & Miles",
@@ -676,8 +676,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 288,
-    "last_checked": "2026-12-20T17:44:30.156Z"
+    "latency": 273,
+    "last_checked": "2026-12-20T20:46:56.433Z"
   },
   {
     "name": "OpenApps",
@@ -686,8 +686,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 354,
-    "last_checked": "2026-12-20T17:44:30.222Z"
+    "latency": 788,
+    "last_checked": "2026-12-20T20:46:56.949Z"
   },
   {
     "name": "Openpath",
@@ -697,7 +697,7 @@
     "category": "APILayer APIs",
     "status": "Offline",
     "latency": null,
-    "last_checked": "2026-12-20T17:44:30.171Z",
+    "last_checked": "2026-12-20T20:46:56.419Z",
     "error": "fetch failed"
   },
   {
@@ -707,8 +707,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1099,
-    "last_checked": "2026-12-20T17:44:30.968Z"
+    "latency": 852,
+    "last_checked": "2026-12-20T20:46:57.014Z"
   },
   {
     "name": "OpenSwissData",
@@ -717,8 +717,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 805,
-    "last_checked": "2026-12-20T17:44:30.675Z"
+    "latency": 617,
+    "last_checked": "2026-12-20T20:46:56.779Z"
   },
   {
     "name": "OptimistFi",
@@ -727,8 +727,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 689,
-    "last_checked": "2026-12-20T17:44:30.559Z"
+    "latency": 571,
+    "last_checked": "2026-12-20T20:46:56.734Z"
   },
   {
     "name": "Pom Labs",
@@ -737,8 +737,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 609,
-    "last_checked": "2026-12-20T17:44:30.480Z"
+    "latency": 583,
+    "last_checked": "2026-12-20T20:46:56.746Z"
   },
   {
     "name": "PourWire",
@@ -747,8 +747,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 622,
-    "last_checked": "2026-12-20T17:44:30.493Z"
+    "latency": 507,
+    "last_checked": "2026-12-20T20:46:56.671Z"
   },
   {
     "name": "Qelka",
@@ -757,8 +757,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 514,
-    "last_checked": "2026-12-20T17:44:30.386Z"
+    "latency": 419,
+    "last_checked": "2026-12-20T20:46:56.583Z"
   },
   {
     "name": "QRlanza",
@@ -767,8 +767,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 992,
-    "last_checked": "2026-12-20T17:44:30.864Z"
+    "latency": 1007,
+    "last_checked": "2026-12-20T20:46:57.171Z"
   },
   {
     "name": "RealMarket",
@@ -777,8 +777,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 2145,
-    "last_checked": "2026-12-20T17:44:32.017Z"
+    "latency": 1687,
+    "last_checked": "2026-12-20T20:46:57.852Z"
   },
   {
     "name": "Refnusa",
@@ -787,8 +787,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1182,
-    "last_checked": "2026-12-20T17:44:31.055Z"
+    "latency": 1300,
+    "last_checked": "2026-12-20T20:46:57.465Z"
   },
   {
     "name": "RegSentry",
@@ -797,8 +797,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 740,
-    "last_checked": "2026-12-20T17:44:30.613Z"
+    "latency": 730,
+    "last_checked": "2026-12-20T20:46:56.895Z"
   },
   {
     "name": "Requstory",
@@ -807,8 +807,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 604,
-    "last_checked": "2026-12-20T17:44:32.621Z"
+    "latency": 529,
+    "last_checked": "2026-12-20T20:46:58.381Z"
   },
   {
     "name": "Sapling",
@@ -817,8 +817,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 216,
-    "last_checked": "2026-12-20T17:44:32.234Z"
+    "latency": 21,
+    "last_checked": "2026-12-20T20:46:57.874Z"
   },
   {
     "name": "Scalekit",
@@ -827,8 +827,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 632,
-    "last_checked": "2026-12-20T17:44:32.651Z"
+    "latency": 493,
+    "last_checked": "2026-12-20T20:46:58.346Z"
   },
   {
     "name": "Scigantic",
@@ -837,8 +837,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 495,
-    "last_checked": "2026-12-20T17:44:32.515Z"
+    "latency": 319,
+    "last_checked": "2026-12-20T20:46:58.173Z"
   },
   {
     "name": "Scrape.ly",
@@ -847,8 +847,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1259,
-    "last_checked": "2026-12-20T17:44:33.279Z"
+    "latency": 877,
+    "last_checked": "2026-12-20T20:46:58.731Z"
   },
   {
     "name": "ShapelessAI",
@@ -857,8 +857,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 389,
-    "last_checked": "2026-12-20T17:44:32.410Z"
+    "latency": 379,
+    "last_checked": "2026-12-20T20:46:58.234Z"
   },
   {
     "name": "Shop Nobi",
@@ -867,8 +867,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 828,
-    "last_checked": "2026-12-20T17:44:32.849Z"
+    "latency": 773,
+    "last_checked": "2026-12-20T20:46:58.628Z"
   },
   {
     "name": "ShortSync",
@@ -877,8 +877,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 584,
-    "last_checked": "2026-12-20T17:44:32.606Z"
+    "latency": 801,
+    "last_checked": "2026-12-20T20:46:58.657Z"
   },
   {
     "name": "Signal Lab",
@@ -887,8 +887,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1085,
-    "last_checked": "2026-12-20T17:44:33.107Z"
+    "latency": 535,
+    "last_checked": "2026-12-20T20:46:58.392Z"
   },
   {
     "name": "Silicon Floor",
@@ -897,8 +897,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 472,
-    "last_checked": "2026-12-20T17:44:32.494Z"
+    "latency": 1047,
+    "last_checked": "2026-12-20T20:46:58.904Z"
   },
   {
     "name": "Site-Shot",
@@ -907,8 +907,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 686,
-    "last_checked": "2026-12-20T17:44:32.709Z"
+    "latency": 712,
+    "last_checked": "2026-12-20T20:46:58.569Z"
   },
   {
     "name": "SkyAccess",
@@ -917,8 +917,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 749,
-    "last_checked": "2026-12-20T17:44:32.773Z"
+    "latency": 730,
+    "last_checked": "2026-12-20T20:46:58.588Z"
   },
   {
     "name": "SLDX",
@@ -927,8 +927,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 870,
-    "last_checked": "2026-12-20T17:44:32.894Z"
+    "latency": 649,
+    "last_checked": "2026-12-20T20:46:58.508Z"
   },
   {
     "name": "SocialTap",
@@ -937,8 +937,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 677,
-    "last_checked": "2026-12-20T17:44:32.702Z"
+    "latency": 587,
+    "last_checked": "2026-12-20T20:46:58.446Z"
   },
   {
     "name": "Sofya",
@@ -947,8 +947,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 916,
-    "last_checked": "2026-12-20T17:44:32.941Z"
+    "latency": 768,
+    "last_checked": "2026-12-20T20:46:58.627Z"
   },
   {
     "name": "Suumer",
@@ -957,8 +957,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 789,
-    "last_checked": "2026-12-20T17:44:32.815Z"
+    "latency": 764,
+    "last_checked": "2026-12-20T20:46:58.624Z"
   },
   {
     "name": "TextKit",
@@ -967,8 +967,8 @@
     "auth": "OAuth",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 661,
-    "last_checked": "2026-12-20T17:44:32.687Z"
+    "latency": 794,
+    "last_checked": "2026-12-20T20:46:58.655Z"
   },
   {
     "name": "The Board Game Database",
@@ -977,8 +977,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Offline",
-    "latency": 620,
-    "last_checked": "2026-12-20T17:44:32.647Z"
+    "latency": 445,
+    "last_checked": "2026-12-20T20:46:58.306Z"
   },
   {
     "name": "TheWavly",
@@ -987,8 +987,8 @@
     "auth": "apiKey",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 1054,
-    "last_checked": "2026-12-20T17:44:33.081Z"
+    "latency": 790,
+    "last_checked": "2026-12-20T20:46:58.652Z"
   },
   {
     "name": "Toolalize",
@@ -997,8 +997,8 @@
     "auth": "No",
     "category": "APILayer APIs",
     "status": "Online",
-    "latency": 916,
-    "last_checked": "2026-12-20T17:44:32.944Z"
+    "latency": 796,
+    "last_checked": "2026-12-20T20:46:58.659Z"
   },
   {
     "name": "Transcript Dock",
@@ -17363,6 +17363,13 @@
     "name": "CollegeFootballData.com",
     "url": "https://collegefootballdata.com",
     "description": "Unofficial detailed American college football statistics, records, and results API",
+    "auth": "apiKey",
+    "category": "Sports & Fitness"
+  },
+  {
+    "name": "CrossFitOS Exercises",
+    "url": "https://crossfitos.com/developers",
+    "description": "3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0",
     "auth": "apiKey",
     "category": "Sports & Fitness"
   },
